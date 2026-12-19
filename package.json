@@ -1,0 +1,22 @@
+{
+  "name": "api_practica",
+  "module": "index.js",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch index.js"
+  },
+  "prisma": {
+    "schema": "src/prisma/schema.prisma"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prisma": "6"
+  },
+  "dependencies": {
+    "@prisma/client": "6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "pg": "^8.16.0"
+  }
+}
